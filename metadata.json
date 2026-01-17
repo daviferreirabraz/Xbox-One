@@ -1,0 +1,5 @@
+{
+  "name": "Project X-Horizon: Xbox One Emulation Roadmap",
+  "description": "A comprehensive technical roadmap and architectural guide for developing a high-performance, open-source Xbox One emulator using modern virtualization and GPU translation techniques.",
+  "requestFramePermissions": []
+}
